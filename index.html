@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BluePeak Solutions | Websites and web applications</title>
+<meta name="theme-color" content="#0A1530">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta name="description" content="BluePeak Solutions designs and builds professional websites, booking systems, e-commerce stores and custom web applications for small businesses.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="nojs">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<linearGradient id="bpg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#1B4BD1"/><stop offset=".55" stop-color="#2E8BFF"/><stop offset="1" stop-color="#22C3FF"/></linearGradient><symbol id="peak" viewBox="0 0 130 72"><path fill="url(#bpg)" d="M1 63 36 23l7 9L69 1l18 18-9 3-8-8-24 26-19 16z"/><path fill="url(#bpg)" d="M12 69C45 35 90 17 127 20 92 23 66 41 42 64c-10 0-22 2-30 5z"/><path fill="url(#bpg)" d="M57 60c11-10 23-15 35-19l4 6 5-7 27 25c-20-6-43-11-58-8z"/></symbol><symbol id="wa" viewBox="0 0 24 24"><path d="M12 3.2a8.8 8.8 0 0 0-7.5 13.4L3.4 20.6l4.1-1.1A8.8 8.8 0 1 0 12 3.2z"/><path d="M9 8.5c0 3.6 2.9 6.5 6.5 6.5l1.2-1.3-2.2-1.2-.9.8a4.6 4.6 0 0 1-2.2-2.2l.8-.9L10.9 8.2z"/></symbol>
+<symbol id="mail" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M4 8l8 5.5L20 8"/></symbol>
+<symbol id="pin" viewBox="0 0 24 24"><path d="M12 21c-4-4.2-6.5-7.2-6.5-10.5a6.5 6.5 0 0 1 13 0C18.5 13.8 16 16.8 12 21z"/><circle cx="12" cy="10.5" r="2.3"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.7 2.7L16 9.5"/></symbol>
+<symbol id="site" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M8 21h8"/></symbol>
+<symbol id="cart" viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l3 12h11l2-8H6"/></symbol>
+<symbol id="cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+<symbol id="code" viewBox="0 0 24 24"><path d="M8 8l-5 4 5 4M16 8l5 4-5 4M14 5l-4 14"/></symbol>
+<symbol id="bar" viewBox="0 0 24 24"><path d="M4 20V4M4 20h16M8 16v-5M13 16V8M18 16v-8"/></symbol>
+<symbol id="tool" viewBox="0 0 24 24"><path d="M14.5 6.5a4 4 0 0 0 4.9 4.9L10 20.8a2.5 2.5 0 0 1-3.5-3.5z"/></symbol>
+<symbol id="find" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5"/></symbol>
+<symbol id="plan" viewBox="0 0 24 24"><path d="M4 5h16M4 12h10M4 19h6"/></symbol>
+<symbol id="go" viewBox="0 0 24 24"><path d="M12 3c4 2 6 6 5 11l-5 4-5-4c-1-5 1-9 5-11zM9 18l-2 3M15 18l2 3"/></symbol>
+<symbol id="help" viewBox="0 0 24 24"><path d="M4 13v-2a8 8 0 0 1 16 0v2M4 13h3v5H4zM20 13h-3v5h3z"/></symbol>
+<symbol id="phone" viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></symbol>
+<symbol id="lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></symbol>
+<symbol id="chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></symbol>
+</defs></svg>
+<div id="loader" aria-hidden="true"><div><svg class="mark" style="width:96px;height:53px" viewBox="0 0 130 72" aria-hidden="true"><use href="#peak"/></svg><span></span></div></div>
+
+<header id="hd"><div class="wrap"><nav aria-label="Main">
+ <a class="logo" href="#home" aria-label="BluePeak Solutions home"><svg class="mark" viewBox="0 0 130 72" aria-hidden="true"><use href="#peak"/></svg><span class="lw"><b>Blue<em>Peak</em></b><small>Solutions</small></span></a>
+ <button id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="menu"><svg class="i" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+ <div class="menu" id="menu">
+  <a href="#home">Home</a><a href="#services">Services</a><a href="#about">About</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a>
+  <a class="btn" href="#contact" data-svc="">Get a Quote</a>
+ </div>
+</nav></div><div class="progress" id="prog"></div></header>
+
+<main>
+<section class="hero" id="home">
+ <div class="orb o1"></div><div class="orb o2"></div><div class="gridbg"></div>
+ <div class="wrap grid">
+  <div>
+   <h1>Digital Solutions That <span class="grad">Move Your Business Forward.</span></h1>
+   <p class="lead">We design and develop professional websites, custom web applications and digital solutions that help businesses grow, connect with customers and operate more efficiently.</p>
+   <div class="cta"><a class="btn" href="#contact">Get a Free Quote</a><a class="btn ghost" href="#services">See Our Services</a></div>
+   <div class="stats">
+    <div><span class="count" data-to="6">0</span><small>Core services</small></div>
+    <div><span class="count" data-to="5">0</span><small>Step process</small></div>
+   </div>
+  </div>
+  <div class="mock" id="mock" aria-hidden="true">
+   <span class="chip c1">Responsive</span><span class="chip c2">Bookings</span><span class="chip c3">Dashboards</span>
+   <div class="bar"><i></i><i></i><i></i></div>
+   <div class="screen">
+    <div class="ln b"></div><div class="ln" style="width:80%"></div>
+    <div class="tiles"><div class="tile"></div><div class="tile"></div><div class="tile"></div></div>
+    <div class="chart"><span style="height:35%"></span><span style="height:55%"></span><span style="height:42%"></span><span style="height:75%"></span><span style="height:60%"></span><span style="height:92%"></span></div>
+    <div class="ln" style="width:60%"></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section id="services"><div class="wrap">
+ <div class="rv"><h2>Services</h2><p class="muted">From a simple business site to a custom system built around your process.</p></div>
+ <div class="cards">
+  <div class="card rv"><div class="ico"><svg class="i"><use href="#site"/></svg></div><h3>Business Website Development</h3><p>Professional, responsive websites designed to establish credibility and attract customers.</p></div>
+  <div class="card rv" style="--d:.08s"><div class="ico"><svg class="i"><use href="#cart"/></svg></div><h3>E-commerce Development</h3><p>Online stores with product catalogues, shopping carts and payment integrations.</p></div>
+  <div class="card rv" style="--d:.16s"><div class="ico"><svg class="i"><use href="#cal"/></svg></div><h3>Booking and Appointment Systems</h3><p>Custom booking platforms that allow customers to schedule appointments online.</p></div>
+  <div class="card rv"><div class="ico"><svg class="i"><use href="#code"/></svg></div><h3>Custom Web Applications</h3><p>Business-specific applications designed to simplify processes and improve productivity.</p></div>
+  <div class="card rv" style="--d:.08s"><div class="ico"><svg class="i"><use href="#bar"/></svg></div><h3>Business Dashboards</h3><p>Reporting dashboards, analytics and management systems that make business information easier to understand.</p></div>
+  <div class="card rv" style="--d:.16s"><div class="ico"><svg class="i"><use href="#tool"/></svg></div><h3>Website Maintenance and Support</h3><p>Website updates, technical support, performance improvements and ongoing maintenance.</p></div>
+ </div>
+</div></section>
+
+<section class="dark" id="why"><div class="wrap">
+ <div class="rv"><h2>Why choose us</h2><p>What you can expect when you work with BluePeak Solutions.</p></div>
+ <div class="wy">
+  <div class="w w0 rv"><svg class="i"><use href="#site"/></svg><h3>Professional, modern design</h3><p>A clean look that reflects your brand and makes customers trust you.</p><svg class="wm" viewBox="0 0 130 72" aria-hidden="true"><use href="#peak"/></svg></div>
+  <div class="w w1 rv" style="--d:.06s"><h3>Mobile-friendly</h3><p>Works on phones, tablets and desktops.</p><div class="ph" aria-hidden="true"><i></i><i></i><i></i></div></div>
+  <div class="w w2 rv" style="--d:.12s"><div class="sl" aria-hidden="true"><i style="--p:30%"></i><i style="--p:72%"></i><i style="--p:50%"></i></div><h3>Tailored to you</h3><p>Built around your business, not a generic template.</p></div>
+  <div class="w w3 rv" style="--d:.18s"><svg class="sh" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg><h3>Performance and security</h3><p>Fast pages and careful data handling.</p><div class="pb" aria-hidden="true"><i></i></div></div>
+  <div class="w w4 rv"><h3>Clear communication</h3><p>You know what is happening at every stage.</p><div class="bb" aria-hidden="true"><span>Any updates?</span><span class="me">Here’s where we are.</span></div></div>
+  <div class="w w5 rv" style="--d:.08s"><div class="coin" aria-hidden="true">R</div><h3>Affordable packages</h3><p>Options to suit small business budgets.</p></div>
+  <div class="w w6 rv" style="--d:.16s"><div class="pl" aria-hidden="true"><svg class="i"><use href="#help"/></svg></div><h3>Ongoing support</h3><p>Help and updates after launch.</p></div>
+ </div>
+</div></section>
+
+<section id="process"><div class="wrap">
+ <div class="rv" style="text-align:center"><h2>Our development process</h2><p class="muted" style="margin:0 auto">From idea to finished website in five steps.</p></div>
+ <ol class="steps rv" id="steps">
+  <li><div class="ico"><svg class="i"><use href="#find"/></svg></div><h3>Discovery</h3><p>Understand the business and its requirements.</p></li>
+  <li><div class="ico"><svg class="i"><use href="#plan"/></svg></div><h3>Planning</h3><p>Define the structure, features and design.</p></li>
+  <li><div class="ico"><svg class="i"><use href="#code"/></svg></div><h3>Development</h3><p>Build and test the solution.</p></li>
+  <li><div class="ico"><svg class="i"><use href="#go"/></svg></div><h3>Launch</h3><p>Deploy the finished website or application.</p></li>
+  <li><div class="ico"><svg class="i"><use href="#help"/></svg></div><h3>Support</h3><p>Provide updates and ongoing assistance.</p></li>
+ </ol>
+</div></section>
+
+<section id="pricing" class="alt"><div class="wrap">
+ <div class="rv"><h2>Pricing</h2><p class="muted">No fixed packages. We talk about what you need and agree a price together.</p></div>
+ <div class="prices">
+  <div class="card price hot rv"><h3>Get your website from</h3><div class="amt" style="font-size:3rem">R1,000</div><span class="muted">The final price depends on the complexity of the project.</span>
+   <ul><li>Simple business websites start here</li><li>More pages, bookings, online shops or databases cost more</li><li>You see the price and agree to it before we start</li></ul>
+   <a class="btn" href="#contact" data-svc="Business website">Discuss my project</a></div>
+  <div class="agree2">
+   <h3>How we agree a price</h3>
+   <ol class="flow">
+    <li class="stp"><span class="n">1</span><div><b>Tell us what you need</b><p>Send the enquiry form or message us.</p></div></li>
+    <li class="stp"><span class="n">2</span><div><b>We talk it through</b><p>We ask questions and suggest the simplest way to get you what you need.</p></div></li>
+    <li class="stp"><span class="n">3</span><div><b>We agree a price together</b><p>You decide whether it works for your budget before any work begins.</p></div></li>
+   </ol>
+   <div class="factors stp"><h4>What affects the price</h4><div class="fc"><span>Number of pages</span><span>Booking or shop features</span><span>Databases and logins</span><span>How custom the design is</span></div></div>
+  </div>
+ </div>
+</div></section>
+
+<section id="about"><div class="wrap two">
+ <div class="rv"><h2>About us</h2>
+  <p>BluePeak Solutions is a digital development business focused on helping businesses and organisations improve their online presence through technology.</p>
+  <p>We combine technical knowledge with a clear, straightforward way of working: we listen first, build with care and stay available after launch.</p></div>
+ <div class="abt rv">
+  <div class="at t1"><div><h3>Reliable</h3><p>Clear timelines and honest updates.</p></div><div class="tl" aria-hidden="true"><i></i><i></i><i></i></div><svg class="wm" viewBox="0 0 130 72" aria-hidden="true"><use href="#peak"/></svg></div>
+  <div class="at t2"><h3>Creative</h3><p>Design made for your brand.</p><div class="sw" aria-hidden="true"><i></i><i></i><i></i><i></i></div></div>
+  <div class="at t3"><h3>Technical</h3><p>Modern, maintainable code.</p><div class="cd" aria-hidden="true"><span>&lt;site&gt;</span><span>&nbsp;&nbsp;clean();</span><span>&lt;/site&gt;</span></div></div>
+  <div class="at t4"><div><h3>Quality-focused</h3><p>Tested on phone, tablet and desktop.</p></div><svg class="dv" viewBox="0 0 96 38" aria-hidden="true"><rect x="1" y="8" width="14" height="28" rx="3"/><rect x="22" y="3" width="28" height="33" rx="3"/><rect x="57" y="10" width="36" height="21" rx="2"/><path d="M54 35h42"/></svg></div>
+ </div>
+</div></section>
+
+<section id="contact" class="alt"><div class="wrap">
+ <div class="cx rv">
+  <aside class="cl">
+   <svg class="cwm" viewBox="0 0 130 72" aria-hidden="true"><use href="#peak"/></svg>
+   <h2>Request a quote</h2>
+   <p>Let’s talk about your project and agree a price together.</p>
+   <div class="cways">
+    <a class="cw" href="https://wa.me/27662338824" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp"><span class="cwi"><svg class="i"><use href="#wa"/></svg></span><span class="cwt"><b>WhatsApp</b></span><svg class="i arr" aria-hidden="true"><use href="#arrow"/></svg></a>
+    <a class="cw" href="mailto:kgothatsodavidsegwapa2003@gmail.com" aria-label="Email us"><span class="cwi"><svg class="i"><use href="#mail"/></svg></span><span class="cwt"><b>Email</b></span><svg class="i arr" aria-hidden="true"><use href="#arrow"/></svg></a>
+   </div>
+  </aside>
+  <form id="cf" class="rv" novalidate>
+   <div class="fh"><h3>Tell us about your project</h3><p>Fill in a few details, then send them to us on WhatsApp or by email.</p></div>
+   <div class="f"><input id="fn" required autocomplete="name" placeholder=" "><label for="fn">Full name</label><div class="err"></div></div>
+   <div class="f"><input id="fb" autocomplete="organization" placeholder=" "><label for="fb">Business name</label><div class="err"></div></div>
+   <div class="f m1"><input id="fe" type="email" required autocomplete="email" placeholder=" "><label for="fe">Email address</label><div class="err"></div></div>
+   <div class="f m1"><input id="fp" type="tel" autocomplete="tel" placeholder=" "><label for="fp">Phone number</label><div class="err"></div></div>
+   <div class="f sel"><select id="fs"><option>Website</option><option>Online shop</option><option>Booking system</option><option>Web app</option><option>Dashboard</option><option>Support</option></select><label for="fs">Service required</label></div>
+   <div class="f sel"><select id="fbd"><option>Not sure yet</option><option>Under R5k</option><option>R5k to R15k</option><option>R15k to R40k</option><option>Over R40k</option></select><label for="fbd">Project budget</label></div>
+   <div class="f full"><textarea id="fd" rows="3" required placeholder=" "></textarea><label for="fd">Project description</label><div class="err"></div></div>
+   <div class="full acts">
+    <p class="via">Submit your enquiry via</p>
+    <button class="btn" type="submit"><svg class="i"><use href="#wa"/></svg><span class="pre">Submit on </span>WhatsApp</button>
+    <button class="btn line" type="button" data-via="em"><svg class="i"><use href="#mail"/></svg><span class="pre">Submit by </span>email</button>
+   </div>
+   <div class="full status" id="fst" role="status" hidden></div>
+  </form>
+ </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+ <div class="cols">
+  <div><a class="logo" href="#home" style="margin-bottom:14px" aria-label="BluePeak Solutions home"><svg class="mark" viewBox="0 0 130 72" aria-hidden="true"><use href="#peak"/></svg><span class="lw"><b>Blue<em>Peak</em></b><small>Solutions</small></span></a><p>Websites, web applications and digital solutions for businesses and organisations.</p><p style="color:#fff;font-style:italic;letter-spacing:.14em;font-size:.85rem">Build • Innovate • Grow</p></div>
+  <div><h3>Quick links</h3><a href="#home">Home</a><a href="#services">Services</a><a href="#about">About</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a></div>
+  <div><h3>Services</h3><a href="#services">Websites</a><a href="#services">E-commerce</a><a href="#services">Booking systems</a><a href="#services">Web applications</a></div>
+  <div><h3>Contact</h3><p>Pretoria, South Africa</p><div class="fi"><a class="wa-i" href="https://wa.me/27662338824" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="i"><use href="#wa"/></svg></a><a href="mailto:kgothatsodavidsegwapa2003@gmail.com" aria-label="Email"><svg class="i"><use href="#mail"/></svg></a></div></div>
+ </div>
+ <div class="copy">© 2026 BluePeak Solutions. All rights reserved.</div>
+</div></footer>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
